@@ -1,0 +1,44 @@
+TO DUST YOU WILL RETURN (Demo) — HOW TO PLAY
+=============================================
+
+PREREQUISITE:
+Make sure Python 3 is installed on your computer.
+(If not, download it from https://www.python.org/downloads/
+ — on Windows, check the box "Add Python to PATH" during installation!)
+
+----------------------------------------------------------------------
+ON MAC (Terminal):
+----------------------------------------------------------------------
+1. Double-click the zip file in your Downloads folder to unzip it.
+2. Open the Terminal app (Cmd + Space -> type Terminal -> Enter).
+3. Copy and paste these 3 lines and press Enter:
+
+   cd ~/Downloads/to-dust-you-will-return
+   pip3 install pygame
+   python3 to_dust_you_will_return.py
+
+----------------------------------------------------------------------
+ON WINDOWS (Command Prompt / PowerShell):
+----------------------------------------------------------------------
+1. Right-click the zip file in Downloads -> Extract All.
+2. Open Command Prompt (press Windows key -> type cmd -> Enter).
+3. Copy and paste these 3 lines and press Enter:
+
+   cd %USERPROFILE%\Downloads\to-dust-you-will-return
+   pip install pygame
+   python to_dust_you_will_return.py
+
+----------------------------------------------------------------------
+CONTROLS:
+----------------------------------------------------------------------
+- WASD / Arrow Keys : Move (hold SHIFT to sprint)
+- [E]               : Dash
+- [Z] or [Enter]    : Talk, inspect, open doors & chests, advance cutscenes
+- [Space]           : Humus Wave (stun machines, clear briars, light braziers)
+- [J]               : Objectives, 24 Side Quests, Artifacts & Field Guide
+- [TAB] / [M]       : Region Map / Continent Map (Fast Travel)
+- [I] / [U] / [C]   : Satchel / Essence Upgrades / Philosophy Codex
+- [F11] / Alt+Enter : Toggle Fullscreen (or drag any window corner to resize)
+- [B]               : Mute / Unmute Music
+- [Esc]             : Pause & 3-Slot Save / Load
+- [F9]              : Toggle DEMO UNLOCK (opens all 8 regions & final battle)

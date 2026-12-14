@@ -1,0 +1,238 @@
+{
+  "project_title": "The Ladder & The Humus",
+  "core_question": "What would technological progress be if it was carried as responsibility and not claimed as a right?",
+  "index_legend": {
+    "up_arrow": "Subtopic 1 — Change is the Only Constant (cosmic dynamism, challenging stagnation, technology as a ladder)",
+    "square": "Subtopic 2 — The Responsible Transhumanist (reducing suffering vs. Icarus/Baconian/industrial hubris)",
+    "wave": "Subtopic 3 — Inspiration from Founding Myths (kinship, sacredness, harm to one part harms the whole)",
+    "alpha": "Subtopic 4 — Mantle of Responsibility (obligation, limits, stewardship over unchecked entitlement)"
+  },
+  "entries": [
+    {
+      "id": "cpb-p01-split",
+      "page": 1,
+      "index_symbol": "↑",
+      "voice": "User Marginalia & Half Dome Sketch",
+      "summary": "Sketch of Half Dome ('grandeur, insignificance, fragility of existence') alongside the claim that humans are 'both of nature and beyond it' and that morals are created by humanity.",
+      "tension_tags": [
+        "ladder_vs_humus",
+        "emergence_vs_exemption",
+        "morality_and_nature"
+      ],
+      "sketch_ref": "half_dome_ledge",
+      "rpg_hooks": {
+        "encounter_ids": [
+          "hollow_stag",
+          "top_hat_sovereign"
+        ],
+        "action_affinity": [
+          "ASCEND",
+          "RECIPROCATE"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p04-exceptionalism",
+      "page": 4,
+      "index_symbol": "~",
+      "voice": "Course Notes — Exceptionalism & Cosmopolis",
+      "summary": "Defines human exceptionalism as faith in exemption from laws of nature, critiques Cosmopolis (civilization walling off 'chaotic' wilderness), and notes dominion as a hard form of stewardship.",
+      "tension_tags": [
+        "sacrifice_zone",
+        "ladder_vs_humus"
+      ],
+      "sketch_ref": null,
+      "rpg_hooks": {
+        "encounter_ids": [
+          "warden_cosmopolis",
+          "hollow_stag"
+        ],
+        "action_affinity": [
+          "COMPOST",
+          "RECIPROCATE"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p07-cree-dam",
+      "page": 7,
+      "index_symbol": "~",
+      "voice": "Cree Reciprocity & Dam Critique",
+      "summary": "Animals are treated as a 'who' rather than a resource within circular exchange; contrasts this with labeling living Cree hunting territory an 'untouched wasteland/empty' for hydroelectric damming.",
+      "tension_tags": [
+        "who_vs_what",
+        "sacrifice_zone",
+        "reciprocity"
+      ],
+      "sketch_ref": null,
+      "rpg_hooks": {
+        "encounter_ids": [
+          "hollow_stag",
+          "warden_cosmopolis"
+        ],
+        "action_affinity": [
+          "RECIPROCATE",
+          "REST"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p13-thiel-stagnation",
+      "page": 13,
+      "index_symbol": "↑",
+      "voice": "Thiel / Antichrist Notes & Burning Globe Sketch",
+      "summary": "Contrasts 'Usher in an age of stagnation' against 'Growth at all costs,' alongside a sketch of an inverted cross pointing at a burning globe and the line about the world made clean for a 'new rigid man.'",
+      "tension_tags": [
+        "stagnation_vs_hubris",
+        "ladder_vs_humus"
+      ],
+      "sketch_ref": "inverted_cross_globe",
+      "rpg_hooks": {
+        "encounter_ids": [
+          "top_hat_sovereign",
+          "bacon_loom"
+        ],
+        "action_affinity": [
+          "COMPOST",
+          "ASCEND"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p22-shmittah",
+      "page": 22,
+      "index_symbol": "α",
+      "voice": "Jewish Ecology & Shmittah",
+      "summary": "Humans are temporary tenants on land that belongs to God; Shmittah gives the land a seventh-year Sabbath rest and warns that injustice and abuse bring ecological consequences.",
+      "tension_tags": [
+        "right_vs_responsibility",
+        "rest_and_limits"
+      ],
+      "sketch_ref": null,
+      "rpg_hooks": {
+        "encounter_ids": [
+          "hollow_stag",
+          "top_hat_sovereign"
+        ],
+        "action_affinity": [
+          "REST",
+          "RECIPROCATE"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p25-bacon-factory",
+      "page": 25,
+      "index_symbol": "□",
+      "voice": "Francis Bacon & 'Still Are Like Gods' Note",
+      "summary": "Under 'Once we were like gods,' adds 'still are in my opinion just misguided' alongside notes on Bacon recasting creation as a 'giant factory' and gendering nature for interrogation.",
+      "tension_tags": [
+        "ladder_vs_humus",
+        "factory_logic",
+        "right_vs_responsibility"
+      ],
+      "sketch_ref": null,
+      "rpg_hooks": {
+        "encounter_ids": [
+          "bacon_loom",
+          "top_hat_sovereign"
+        ],
+        "action_affinity": [
+          "COMPOST",
+          "ASCEND"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p30-ladder-robot",
+      "page": 30,
+      "index_symbol": "□",
+      "voice": "Transhumanism Manifesto & Robot Sketch",
+      "summary": "Argues 'Technology is a Ladder,' challenges Beal on overcoming biological limits, names persisting/spreading (Kardashev Type I-III), sketches stick-to-robot, and notes 'can only grasp, never to touch, never to feel.'",
+      "tension_tags": [
+        "ladder_vs_humus",
+        "anesthesia_vs_feeling",
+        "stagnation_vs_hubris"
+      ],
+      "sketch_ref": "stick_to_robot",
+      "rpg_hooks": {
+        "encounter_ids": [
+          "bacon_loom",
+          "top_hat_sovereign"
+        ],
+        "action_affinity": [
+          "ASCEND",
+          "COMPOST"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p34-golem-loop",
+      "page": 34,
+      "index_symbol": "~",
+      "voice": "Topography Loop & Humus Etymology",
+      "summary": "Connects songlines -> etymology -> humus -> golems -> Justification alongside humus/ha'adamah creatureliness.",
+      "tension_tags": [
+        "humus_creatureliness",
+        "golem_and_ai",
+        "justification"
+      ],
+      "sketch_ref": "golem_loop_diagram",
+      "rpg_hooks": {
+        "encounter_ids": [
+          "bacon_loom",
+          "hollow_stag"
+        ],
+        "action_affinity": [
+          "COMPOST",
+          "RECIPROCATE"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p35-bear-encounter",
+      "page": 35,
+      "index_symbol": "~",
+      "voice": "Bear Encounter & Embodied Vulnerability",
+      "summary": "Near-death bear encounter ('fear of being eaten') as a physical reminder that humans remain vulnerable inside the food web rather than abstract spectators.",
+      "tension_tags": [
+        "humus_creatureliness",
+        "food_web_vulnerability"
+      ],
+      "sketch_ref": null,
+      "rpg_hooks": {
+        "encounter_ids": [
+          "hollow_stag",
+          "top_hat_sovereign"
+        ],
+        "action_affinity": [
+          "REST",
+          "RECIPROCATE"
+        ]
+      }
+    },
+    {
+      "id": "cpb-p36-severed-earth",
+      "page": 36,
+      "index_symbol": "□",
+      "voice": "Top-Hat on Severed Earth & 'The Fall'",
+      "summary": "Sketch of a figure in a top hat standing on a severed block of Earth alongside Gregory Alan Isakov's 'The Fall' and a cluster linking paradox, religion, exceptionalism, purpose, and selfishness.",
+      "tension_tags": [
+        "ladder_vs_humus",
+        "sacrifice_zone",
+        "stagnation_vs_hubris"
+      ],
+      "sketch_ref": "top_hat_severed_earth",
+      "rpg_hooks": {
+        "encounter_ids": [
+          "top_hat_sovereign",
+          "warden_cosmopolis"
+        ],
+        "action_affinity": [
+          "COMPOST",
+          "REST"
+        ]
+      }
+    }
+  ]
+}
