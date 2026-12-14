@@ -53,6 +53,26 @@ jobs:
         run: |
           pygbag --build --title "To Dust You Will Return" _web_src
 
+          - name: Build WebAssembly bundle with Pygbag
+        run: |
+          pygbag --build --title "To Dust You Will Return" _web_src
+
+      - name: Block search engine indexing
+        run: |
+          python3 - << 'EOF'
+          import re
+          p = "_web_src/build/web/index.html"
+          html = open(p, encoding="utf-8").read()
+          tag = '<meta name="robots" content="noindex, nofollow">'
+          if 'noindex' not in html.lower():
+              out, n = re.subn(r'(<head[^>]*>)', r'\1\n  ' + tag, html, count=1, flags=re.I)
+              html = out if n else (tag + '\n' + html)
+              open(p, "w", encoding="utf-8").write(html)
+          EOF
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
