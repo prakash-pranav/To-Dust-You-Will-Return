@@ -53,10 +53,6 @@ jobs:
         run: |
           pygbag --build --title "To Dust You Will Return" _web_src
 
-          - name: Build WebAssembly bundle with Pygbag
-        run: |
-          pygbag --build --title "To Dust You Will Return" _web_src
-
       - name: Block search engine indexing
         run: |
           python3 - << 'EOF'
@@ -69,9 +65,6 @@ jobs:
               html = out if n else (tag + '\n' + html)
               open(p, "w", encoding="utf-8").write(html)
           EOF
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
